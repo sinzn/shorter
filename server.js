@@ -63,6 +63,11 @@ app.get("/", async (req,res)=>{
       t.select();document.execCommand("copy");document.body.removeChild(t);alert('Copied: '+text);
     }
   </script>
+    <footer
+        style="position: fixed; bottom: 0; left: 50%; transform: translateX(-50%); padding: 8px 16px; font-family: Arial, sans-serif; font-size: 11px; z-index: 1000;">
+        Created by <a href="http://www.shivam-singh.com/" " target="_blank" style="text-decoration: none; color: #0366d6;"> Shivam Singh </a> | Source available on
+        <a href="https://github.com/sinzn/shorter "target="_blank" style="text-decoration: none; color: #0366d6;">GitHub</a>.
+    </footer>
   </body></html>`);
 });
 
